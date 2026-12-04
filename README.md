@@ -48,7 +48,7 @@
 <!-- Contacto: el enlace de LinkedIn muestra tu nombre completo en la URL. Decide si lo pones. -->
 
 <p> <a href="https://www.linkedin.com/in/adriana-milenka-tcardoso/"><img src="https://img.shields.io/badge/LinkedIn-8B0000?style=for-the-badge&logo=linkedin&logoColor=E8C07D"/></a> </p> <p align="center">☾ &nbsp; ⋆ &nbsp; ✦ &nbsp; ⋆ &nbsp; ☽</p>
-<p align="center">☾ &nbsp; ⋆ &nbsp; ✦ &nbsp; ⋆ &nbsp; ☽</p>
+
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:8B0000,50:4A0E1C,100:0D0208&height=120&section=footer" width="100%" alt="footer"/>
