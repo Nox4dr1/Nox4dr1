@@ -12,10 +12,10 @@
 
 ### ✦ II · The High Priestess — *about me*
 
-- 🔭 Systems Engineering student · La Paz, Bolivia <!-- quita la ciudad si no quieres mostrarla -->
+- 🔭 Systems Engineering student · Bolivia 
 - 🧬 Biologist at heart: research internship in a physiology lab in Québec, Canada (2022)
-- 🌌 Into data, cybersecurity, MLL, IoT and chaotic systems
-- 🗝️ Español · Français · English <!-- ajusta según tu nivel real -->
+- 🌌 Into data, cybersecurity, LLMs, IoT and chaotic systems
+- 🗝️ Español · Français · English 
 
 ### ✦ I · The Magician — *tools I conjure with*
 
@@ -43,11 +43,11 @@
 ### ✦ XVII · The Star — *what I'm reaching for*
 
 - 🌠 Internships and remote roles in data or software development
-- 💬 Ask me about: data, biology × data, IoT sensors, why chaos is beautiful
+- 💬 Ask me about: data science, biology × data, IoT sensors, why chaos is beautiful
 
 <!-- Contacto: el enlace de LinkedIn muestra tu nombre completo en la URL. Decide si lo pones. -->
 
-
+<p> <a href="https://www.linkedin.com/in/adriana-milenka-tcardoso/"><img src="https://img.shields.io/badge/LinkedIn-8B0000?style=for-the-badge&logo=linkedin&logoColor=E8C07D"/></a> </p> <p align="center">☾ &nbsp; ⋆ &nbsp; ✦ &nbsp; ⋆ &nbsp; ☽</p>
 <p align="center">☾ &nbsp; ⋆ &nbsp; ✦ &nbsp; ⋆ &nbsp; ☽</p>
 
 <p align="center">
